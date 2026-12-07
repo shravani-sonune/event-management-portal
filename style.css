@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #333;
+}
+
+header {
+    background: #243b55;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header button {
+    margin-top: 12px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #243b55;
+    margin-bottom: 20px;
+}
+
+section p {
+    line-height: 1.6;
+}
+
+#events {
+    background: #e6edf5;
+}
+
+.event-card {
+    display: inline-block;
+    width: 250px;
+    margin: 12px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#admin {
+    background: white;
+}
+
+#registrationList {
+    margin-top: 20px;
+}
+
+.dark-mode {
+    background: #1e293b;
+    color: white;
+}
+
+.dark-mode header {
+    background: #0f172a;
+}
+
+.dark-mode section {
+    background: #1e293b;
+    color: white;
+}
+
+.dark-mode section h2 {
+    color: #93c5fd;
+}
+
+.dark-mode .event-card,
+.dark-mode form {
+    background: #334155;
+    color: white;
+}
+
+.dark-mode #admin {
+    background: #1e293b;
+}

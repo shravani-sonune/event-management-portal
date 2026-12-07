@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Event Management Portal</h1>
+        <button id="themeToggle">Change Theme</button>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#register">Register</a>
+            <a href="#admin">Admin</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Welcome to Our Event Portal</h2>
+        <p>Explore upcoming events and register online.</p>
+    </section>
+
+    <section id="events">
+        <h2>Upcoming Events</h2>
+        <div id="eventList"></div>
+    </section>
+
+    <section id="register">
+        <h2>Event Registration</h2>
+
+        <form id="registrationForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+
+            <select id="event" required>
+                <option value="">Select an Event</option>
+            </select>
+
+            <button type="submit">Register Now</button>
+        </form>
+
+        <p id="successMessage"></p>
+    </section>
+
+    <section id="admin">
+        <h2>Admin Login</h2>
+
+        <input type="password" id="adminPassword" placeholder="Enter Admin Password">
+        <button onclick="adminLogin()">Login</button>
+
+        <div id="dashboard" style="display: none;">
+            <h3>Registered Participants</h3>
+            <div id="registrationList"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
