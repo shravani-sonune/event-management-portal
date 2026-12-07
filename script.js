@@ -77,6 +77,7 @@ function adminLogin() {
     const password = document.getElementById("adminPassword").value;
 
     if (password === "admin123") {
+    document.getElementById("adminLogin").style.display = "none";
         document.getElementById("dashboard").style.display = "block";
         showRegistrations();
     } else {
