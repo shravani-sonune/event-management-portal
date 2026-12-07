@@ -85,35 +85,34 @@ function adminLogin() {
 }
 
 function showRegistrations() {
-    const registrations =
-        JSON.parse(localStorage.getItem("registrations")) || [];
-
-    const registrationList =
-        document.getElementById("registrationList");
-
+  window.displayRegistrations = function(registrations) {
+    const registrationList = document.getElementById("registrationList");
     registrationList.innerHTML = "";
 
     if (registrations.length === 0) {
-        registrationList.textContent = "No registrations yet.";
-        return;
+      registrationList.textContent = "No registrations yet.";
+      return;
     }
 
     registrations.forEach(function(registration) {
-        const div = document.createElement("div");
+      const div = document.createElement("div");
+      div.className = "event-card";
 
-        div.className = "event-card";
-
-        div.innerHTML = `
-            <h3>${registration.name}</h3>
-            <p>Registration ID: ${registration.id}</p>
-            <p>Email: ${registration.email}</p>
-            <p>Phone: ${registration.phone}</p>
-            <p>Event: ${registration.event}</p>
-            <p>Date: ${registration.date}</p>
-        `;
-
-        registrationList.appendChild(div);
+      div.innerHTML = `
+        <h3>${registration["Name"]}</h3>
+        <p>Registration ID: ${registration["Registration ID"]}</p>
+        <p>Email: ${registration["Email"]}</p>
+        <p>Phone: ${registration["Phone"]}</p>
+        <p>Event: ${registration["Event"]}</p>
+        <p>Date: ${registration["Date & Time"]}</p>
+      `;
+      registrationList.appendChild(div);
     });
+  };
+
+  const script = document.createElement("script");
+  script.src = SCRIPT_URL + "?callback=displayRegistrations";
+  document.body.appendChild(script);
 }
 const themeToggle = document.getElementById("themeToggle");
 
