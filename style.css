@@ -1,3 +1,10 @@
+:root {
+    --bg-color: #f4f6fa;
+    --text-color: #333;
+    --header-bg: #243b55;
+    --card-bg: #ffffff;
+    --heading-color: #243b55;
+}
 * {
     margin: 0;
     padding: 0;
@@ -6,12 +13,13 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f6fa;
-    color: #333;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
 }
 
 header {
-    background: #243b55;
+    background:var(--header-bg);
     color: white;
     padding: 20px;
     text-align: center;
@@ -117,10 +125,27 @@ button:hover {
     color: #93c5fd;
 }
 
+dark-mode {
+    --bg-color: #1e293b;
+    --text-color: white;
+    --header-bg: #0f172a;
+    --card-bg: #334155;
+    --heading-color: #93c5fd;
+}
+
+.dark-mode section {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.dark-mode section h2 {
+    color: var(--heading-color);
+}
+
 .dark-mode .event-card,
 .dark-mode form {
-    background: #334155;
-    color: white;
+    background: var(--card-bg);
+    color: var(--text-color);
 }
 
 .dark-mode #admin {
